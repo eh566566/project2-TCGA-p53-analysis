@@ -9,7 +9,8 @@ This project is comprised of 3 notebooks: `01_cohort_table_Commit5`, `02_p53_ana
 
 ## Gene and cancer focus:
 Specifically, the gene RPS27L was analysed in liver hepatocellular carcinoma (LIHC).
-Conclusion:
+
+## Conclusion:
 RPS27L (ribosomal protein S27L) shows a significantly lower expression following p53 loss , supporting the hypothesis that RPS27L is a p53 target gene. A reduced copy number detected in tumour samples could also partly explain the lower gene expression.
 
 ## Data: 
